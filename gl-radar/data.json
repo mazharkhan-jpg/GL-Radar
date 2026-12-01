@@ -1,8 +1,8 @@
 {
- "built_at": "2026-11-30T10:20:25.373808+00:00",
+ "built_at": "2026-12-01T17:53:58.502819+00:00",
  "apify": {
-  "month": "2026-11",
-  "spent_usd": 1.57,
+  "month": "2026-12",
+  "spent_usd": 0.0,
   "budget_usd": 4.6
  },
  "window": {
@@ -197,21 +197,6 @@
    "view": "pending"
   },
   {
-   "id": 939,
-   "company": "big_noise",
-   "title": "! Image 4 https://media.licdn.com/dms/image/v2/C5603AQEIMAPwtTzT7Q/profile-displayphoto-shrink 100 100/profile-displayphoto-shrink 100 100/0...",
-   "url": "https://www.linkedin.com/company/big-noise-music-group/posts/",
-   "source": "linkedin",
-   "author": "linkedin.com/company/big-noise-music-group",
-   "published_at": "2026-11-24T11:29:21.180558+00:00",
-   "category": "press_feature",
-   "importance": 81,
-   "summary": "! Image 4 https://media.licdn.com/dms/image/v2/C5603AQEIMAPwtTzT7Q/profile-displayphoto-shrink 100 100/profile-displayph",
-   "angle": "Feature share. Pull one strong line; link the piece in stories.",
-   "caption": "",
-   "view": "pending"
-  },
-  {
    "id": 938,
    "company": "necaxa",
    "title": "Primer equipo TRAS EL CIERRE DEL TORNEO, LOS RAYOS ROMPEN FILAS",
@@ -224,7 +209,7 @@
    "summary": "Primer equipo TRAS EL CIERRE DEL TORNEO, LOS RAYOS ROMPEN FILAS",
    "angle": "Low priority. Reshare to stories if the week needs filling.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 935,
