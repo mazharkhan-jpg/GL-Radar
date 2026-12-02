@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-01T17:53:58.502819+00:00",
+ "built_at": "2026-12-02T23:10:24.330050+00:00",
  "apify": {
   "month": "2026-12",
   "spent_usd": 0.0,
@@ -181,6 +181,36 @@
   }
  ],
  "items": [
+  {
+   "id": 952,
+   "company": "breakaway",
+   "title": "David Guetta tops lineup for Tampa’s Breakaway Music Festival",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVHdaQTM4cWxHcTRxQmo0Qjd0OHl0bjRZU3U0Xzd0dUxiaWtQbzFud2lQODFVdXNtWHBTRjJaUkdPR0xYZ0g1Z3cya3lzUkRFNTlSUXRKajl1RHotNVRva1dJRDU3QloydkNkS2Q4djRpdTZEMEFXSl8zTFg5ZWtVMGhXM09sTjRLT3VSaW4zTjA1ZVBvcExtY01JenRqNHoxTXVOY29OUU9pQQ?oc=5",
+   "source": "google_news",
+   "author": "Yahoo",
+   "published_at": "2026-12-02T12:00:00+00:00",
+   "category": "event_announcement",
+   "importance": 78,
+   "summary": "David Guetta tops lineup for Tampa’s Breakaway Music Festival",
+   "angle": "Save-the-date post now; countdown stories in the week of.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
+   "id": 953,
+   "company": "breakaway",
+   "title": "David Guetta Makes His Breakaway Festival Debut As Tampa Unveils Massive 2027 Electronic Music Lineup",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaFhOUlRNS2dsM2hjOFVrb2ZTRFdtMVBxV29VV2puaWdqNWFIdS1zcEdSdkJ0NURVV29MMkU5MXRMQXJYcVRnY0VENzRYaVlkUGRka3UyUksyRGp5alNsajFiTUhtaHRIdW91WFB3cldxSm55S3hNYWdHYm1tUkhCTzJSTzhJelJxQUFLRlRNRUUxdHMzMHAyVUsxeGI4eG1QN2V6TWtIYzRjWVRWWm1EQlZoS2N4NHB2RTNPcEQwUUVJc2xGY2lleURSMmZSNnZ3bU9mU0s1RkpGUWM?oc=5",
+   "source": "google_news",
+   "author": "That Eric Alper",
+   "published_at": "2026-12-01T19:30:51+00:00",
+   "category": "product_launch",
+   "importance": 91,
+   "summary": "David Guetta Makes His Breakaway Festival Debut As Tampa Unveils Massive 2027 Electronic Music Lineup",
+   "angle": "Product feature. Repost the brand's launch asset; lead with what is new.",
+   "caption": "",
+   "view": "pending"
+  },
   {
    "id": 950,
    "company": "necaxa",
