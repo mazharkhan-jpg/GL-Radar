@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-02T23:10:24.330050+00:00",
+ "built_at": "2026-12-04T02:25:56.494198+00:00",
  "apify": {
   "month": "2026-12",
   "spent_usd": 0.0,
@@ -181,6 +181,36 @@
   }
  ],
  "items": [
+  {
+   "id": 971,
+   "company": "necaxa",
+   "title": "Femenil DANIEL FLORES, NUEVO DIRECTOR TÉCNICO DE CENTELLAS PARA EL CLAUSURA 2027",
+   "url": "https://clubnecaxa.mx/noticias/3847/DANIEL-FLORES-NUEVO-DIRECTOR-TCNICO-DE-CENTELLAS-PARA-EL-CLAUSURA-2027",
+   "source": "website",
+   "author": "clubnecaxa.mx",
+   "published_at": "2026-12-04T02:25:27.339346+00:00",
+   "category": "update",
+   "importance": 79,
+   "summary": "Femenil DANIEL FLORES, NUEVO DIRECTOR TÉCNICO DE CENTELLAS PARA EL CLAUSURA 2027",
+   "angle": "Low priority. Reshare to stories if the week needs filling.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
+   "id": 955,
+   "company": "tmrw_sports",
+   "title": "TGL Adds Seventh Franchise and Launches Women's League as TMRW Sports Valuation Surpasses $1 Billion",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRmtNYVVLQjN1dTZQYlJoY19VeTFJSEpfLU00NjRvR0lEMmI2NUJoa2l2c0pYc3M3Y0R5VFRsbFhtb2huRWpoZjVjeUNaejRCNC1FTVFJVERyX0hNM0FIUmU1ZTE5SE9CaWx1SDc2TFdicklfcDB6VVNodEYxWV9PdnFaZDh2M2V1QUxYTWlDMTRuMllsTncya05fLXlPMy1aWWs3U3htNjFKeE95MTNhRlJsS1h4X1JiUkJybWhVa1pBMFI5Smc?oc=5",
+   "source": "google_news",
+   "author": "Ministry of Sport",
+   "published_at": "2026-12-03T02:26:20+00:00",
+   "category": "investment",
+   "importance": 76,
+   "summary": "TGL Adds Seventh Franchise and Launches Women's League as TMRW Sports Valuation Surpasses $1 Billion",
+   "angle": "Announcement post. Lead with the deal and who is involved; tag the brand.",
+   "caption": "",
+   "view": "pending"
+  },
   {
    "id": 952,
    "company": "breakaway",
