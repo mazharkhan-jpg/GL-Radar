@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-04T02:25:56.494198+00:00",
+ "built_at": "2026-12-05T09:37:19.812317+00:00",
  "apify": {
   "month": "2026-12",
   "spent_usd": 0.0,
@@ -182,6 +182,36 @@
  ],
  "items": [
   {
+   "id": 980,
+   "company": "necaxa",
+   "title": "Fuerzas básicas LOS RAYOS QUE MILITAN EN LA TDP CIERRAN EL 2026 ANTE MINEROS",
+   "url": "https://clubnecaxa.mx/noticias/3848/LOS-RAYOS-QUE-MILITAN-EN-LA-TDP-CIERRAN-EL-2026-ANTE-MINEROS",
+   "source": "website",
+   "author": "clubnecaxa.mx",
+   "published_at": "2026-12-05T09:36:45.345659+00:00",
+   "category": "update",
+   "importance": 79,
+   "summary": "Fuerzas básicas LOS RAYOS QUE MILITAN EN LA TDP CIERRAN EL 2026 ANTE MINEROS",
+   "angle": "Low priority. Reshare to stories if the week needs filling.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
+   "id": 972,
+   "company": "breakaway",
+   "title": "WBNS-TV Events - 2027 Breakaway Music Festival - Friday",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdVJYSnhqR3ZJZGxNX2lQbUFUU3NHc1RQY1JOWFRjdlVBYmMzRXBYNnRoQWRWRFM4SlFpSlhfeVJqXzhRRjdzVjJoYUlVdVl1dHJLNkFYLVFtX3hwS2ZUMWU5UW5ZMEo1SWhiZlpnX0RRUk13cUEtUXd2LUl1eG1GMzFrcWp2Tm1IUkUxdnFBS0lacDI5cmhpeE9Tajl3SVVSTFhwcVFzMWtMUQ?oc=5",
+   "source": "google_news",
+   "author": "10TV",
+   "published_at": "2026-12-04T07:59:20+00:00",
+   "category": "event_announcement",
+   "importance": 78,
+   "summary": "WBNS-TV Events - 2027 Breakaway Music Festival - Friday",
+   "angle": "Save-the-date post now; countdown stories in the week of.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
    "id": 971,
    "company": "necaxa",
    "title": "Femenil DANIEL FLORES, NUEVO DIRECTOR TÉCNICO DE CENTELLAS PARA EL CLAUSURA 2027",
@@ -254,7 +284,7 @@
    "summary": "Cantera NECAXA SE IMPONE ANTE PABELLÓN FC",
    "angle": "Low priority. Reshare to stories if the week needs filling.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 938,
