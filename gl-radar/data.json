@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-05T09:37:19.812317+00:00",
+ "built_at": "2026-12-06T09:17:42.241087+00:00",
  "apify": {
   "month": "2026-12",
   "spent_usd": 0.0,
@@ -182,6 +182,21 @@
  ],
  "items": [
   {
+   "id": 985,
+   "company": "necaxa",
+   "title": "Necaxa appoint Daniel Flores as Liga Femenil winter window moves begin",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NYk02d3pNQ0gyU2Q4cjdZV3RiVXRUVHN4SnYzR01teHhPSklYTW1TUlU5TDlUbTVreHBsMks1S0ZxRGZSZ1R5dzRzc3JKdlE?oc=5",
+   "source": "google_news",
+   "author": "懂球帝",
+   "published_at": "2026-12-05T22:33:00+00:00",
+   "category": "hiring",
+   "importance": 76,
+   "summary": "Necaxa appoint Daniel Flores as Liga Femenil winter window moves begin",
+   "angle": "Stories only, unless the hire is a name people know.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
    "id": 980,
    "company": "necaxa",
    "title": "Fuerzas básicas LOS RAYOS QUE MILITAN EN LA TDP CIERRAN EL 2026 ANTE MINEROS",
@@ -238,6 +253,21 @@
    "importance": 76,
    "summary": "TGL Adds Seventh Franchise and Launches Women's League as TMRW Sports Valuation Surpasses $1 Billion",
    "angle": "Announcement post. Lead with the deal and who is involved; tag the brand.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
+   "id": 981,
+   "company": "breakaway",
+   "title": "David Guetta tops lineup for Tampa’s Breakaway Music Festival",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM3RwajhrNHY4MU42b000alR0SnhUaTg3dUNxMnZwVFlTUl9najhINmMyNkxPWkZ1d0RNUXVoaXBsMFMtSV9YZ2ZhQ0o2b1JQOGNQWkJjdmJoVlRZbXF4MFNnVTRRU2NnNUx2Ylh6T1ozX2R2bDJKZWloZmFzUVFORDhBWTdvMVNiVnM1YzJQTkJJeDc4R1daeV93WUo1SnBINTZiTzVnU2hvMFNXTmVtWm1FUXJJYmVGcE02V2Q5bzhSdWN0MS10bTllUTI?oc=5",
+   "source": "google_news",
+   "author": "Tampa Bay Times",
+   "published_at": "2026-12-02T12:03:18+00:00",
+   "category": "event_announcement",
+   "importance": 72,
+   "summary": "David Guetta tops lineup for Tampa’s Breakaway Music Festival",
+   "angle": "Save-the-date post now; countdown stories in the week of.",
    "caption": "",
    "view": "pending"
   },
@@ -2715,21 +2745,6 @@
    "importance": 53,
    "summary": "NHL still has work to do before approving expanding to a 33rd team in Houston or Austin, Texas",
    "angle": "Milestone post. Lead with where it is available now.",
-   "caption": "",
-   "view": "archive"
-  },
-  {
-   "id": 5,
-   "company": "breakaway",
-   "title": "Capochino: Breakaway Music Festival Philadelphia 2026",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZTIxRDhGd3NSdDNkVGVtandQYmdRc2ZCbFZOanN0U0l4ZHhrbHM2VEQ1b1Z6cHhtSThGdjF4eVQ3YzE2akJVTnRneHNxS0hMY2pFXzR6MndtODh0Q2ppWkM1NWhwYmlLckVFeGNzVGhkcmlpVDlNN2Y5b3dNZjBqQjItc2p1c2dLN0RpQWgxQUJMTWJid0M1UW00ZmR1ZzFzTXV5UmdzM3VScEwzWjRQY0drNU0zOThScjVFM0kxU0FrWWo2?oc=5",
-   "source": "google_news",
-   "author": "The News-Item",
-   "published_at": "2026-09-07T08:06:06+00:00",
-   "category": "event_announcement",
-   "importance": 72,
-   "summary": "Capochino: Breakaway Music Festival Philadelphia 2026",
-   "angle": "Save-the-date post now; countdown stories in the week of.",
    "caption": "",
    "view": "archive"
   }
