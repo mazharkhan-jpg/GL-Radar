@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-08T12:13:36.395561+00:00",
+ "built_at": "2026-12-09T13:20:59.207178+00:00",
  "apify": {
   "month": "2026-12",
   "spent_usd": 0.0,
@@ -269,7 +269,7 @@
    "summary": "David Guetta tops lineup for Tampa’s Breakaway Music Festival",
    "angle": "Save-the-date post now; countdown stories in the week of.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 952,
@@ -284,7 +284,7 @@
    "summary": "David Guetta tops lineup for Tampa’s Breakaway Music Festival",
    "angle": "Save-the-date post now; countdown stories in the week of.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 953,
@@ -299,7 +299,7 @@
    "summary": "David Guetta Makes His Breakaway Festival Debut As Tampa Unveils Massive 2027 Electronic Music Lineup",
    "angle": "Product feature. Repost the brand's launch asset; lead with what is new.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 950,
@@ -2715,36 +2715,6 @@
    "importance": 57,
    "summary": "New Funding Doubles TGL Parent Company Valuation to $1B",
    "angle": "Announcement post. Lead with the deal and who is involved; tag the brand.",
-   "caption": "",
-   "view": "archive"
-  },
-  {
-   "id": 17,
-   "company": "thirty_third_team",
-   "title": "NHL still has work to do before approving expanding to 33rd team in Houston or Austin, Texas",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOY09vNkVudkRsS1JMLXJud1RDeGI4OE9OTjM2eHBDQUthaDdCell3eURyeU5ZTGt6Qmx3czJuLUpQazVtVzFHU01hRHRBdExqb3R2a2hTTVQ5RUZueDFWQW5pWTg5blBWX1JNcFdBb1h6QXlyYXNOa1dGdTFsMDFFa0xFNWtiNVg4cGF5UlhNWW43eElFdFRWaFNic3B4SWNnUlVsVzNWa1BJWUtNWkh6c042dkliS0tKWkFBS3pnVm94ZHVXVW5Ramh5TTVLSDRpT3hxNUJjdUN4NTFsM0ZvbVZEQkl5MktCX00yOFJqcm1fRkF0V0pSZ2QxQ1BCLWV1LVZzUTZFUTRLT3dTYVpyTlNTTQ?oc=5",
-   "source": "google_news",
-   "author": "PinalCentral.com",
-   "published_at": "2026-09-09T21:54:37+00:00",
-   "category": "retail_expansion",
-   "importance": 53,
-   "summary": "NHL still has work to do before approving expanding to 33rd team in Houston or Austin, Texas",
-   "angle": "Milestone post. Lead with where it is available now.",
-   "caption": "",
-   "view": "archive"
-  },
-  {
-   "id": 54,
-   "company": "thirty_third_team",
-   "title": "NHL still has work to do before approving expanding to a 33rd team in Houston or Austin, Texas",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdmF3THZCMWltMksyNWtLUlRBYVNKdEh6Y2xyZmlwMlZHbWNrMXJFcVc1cUVra2NEcUJCYU1YQXB5dXRYZG1fMmk1RVcybkFtRFNQcnhMbXY1SlR0OGNCaktpMHV0QVpjcnMxNVhrWnJGRmNxS1FmMXZVa0xQWUM4cjJ3Szd6MGV2M256cE9FN3lZT01uZWJDdndBX2ZXdm1aQmI2MkZlbHhEWlFITmcyenVaei1mM0Z4ZDI2RmtjNEhERUg0cW5sZHdod212SVhrN1F3dDJGV3d4OEstblhHNnM4enNybF93UEpj?oc=5",
-   "source": "google_news",
-   "author": "The Killeen Daily Herald",
-   "published_at": "2026-09-09T21:40:55+00:00",
-   "category": "retail_expansion",
-   "importance": 53,
-   "summary": "NHL still has work to do before approving expanding to a 33rd team in Houston or Austin, Texas",
-   "angle": "Milestone post. Lead with where it is available now.",
    "caption": "",
    "view": "archive"
   }
