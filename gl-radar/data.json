@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-09T13:20:59.207178+00:00",
+ "built_at": "2026-12-10T15:49:26.450879+00:00",
  "apify": {
   "month": "2026-12",
   "spent_usd": 0.0,
@@ -182,6 +182,68 @@
  ],
  "items": [
   {
+   "id": 1011,
+   "company": "necaxa",
+   "title": "NECXA FIRST TEAM LEARNS ITS COMPETITION SCHEDULE FOR THE 2027 LEAGUES CUP",
+   "url": "https://clubnecaxa.mx/noticias/3849/NECAXA-CONOCE-SU-CALENDARIO-DE-COMPETENCIA-PARA-LA-LEAGUES-CUP-2027-",
+   "source": "website",
+   "author": "clubnecaxa.mx",
+   "published_at": "2026-12-10T15:48:50.081554+00:00",
+   "category": "milestone",
+   "importance": 90,
+   "summary": "NECXA FIRST TEAM LEARNS ITS COMPETITION SCHEDULE FOR THE 2027 LEAGUES CUP",
+   "angle": "Milestone post. Lead with the number or the first.",
+   "caption": "",
+   "view": "pending",
+   "lang": "es",
+   "title_original": "Primer equipo NECAXA CONOCE SU CALENDARIO DE COMPETENCIA PARA LA LEAGUES CUP 2027"
+  },
+  {
+   "id": 1005,
+   "company": "necaxa",
+   "title": "Nashville SC to host Pachuca, Necaxa and Tigres in 2027 Leagues Cup Phase One",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHeHcyT1FtV3VHUm9oUTkzbG9seFVoSldsc0JFTzVUMDBmOEY5aXRWMHZfSnJUM3liVFhnNEdFY3Q2aEhmNDhCYmVMUWhZU28?oc=5",
+   "source": "google_news",
+   "author": "懂球帝",
+   "published_at": "2026-12-09T20:18:00+00:00",
+   "category": "milestone",
+   "importance": 99,
+   "summary": "Nashville SC to host Pachuca, Necaxa and Tigres in 2027 Leagues Cup Phase One",
+   "angle": "Milestone post. Lead with the number or the first.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
+   "id": 1004,
+   "company": "necaxa",
+   "title": "Columbus Crew host LIGA MX sides Tigres UANL, CF Pachuca and Club Necaxa in Leagues Cup 2027",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR3Y0a0E1SmppSjd1T2FCMWdIOHRnalhGMEZzd0Y3UGY1Z1gwWmZXSTRzbXJ4Ujg2N0prR2xvQkZYbl9wTWxNcld0Wl9zWk9nZlJDU2JPc28wa2ptVjEzVXpJQTlTa3k0SW44Z085cFBrYThPWEVseVpPT3daSURkR0pKU0RKcW9NVHROSEpSb2M4a3hvMi0yVTNiR0g3SnpIbS1YRzhWd1ZhdU1hWG1iYmx4Y2cwamJEeGJRWmNIdS1TZnM?oc=5",
+   "source": "google_news",
+   "author": "Columbus Crew",
+   "published_at": "2026-12-09T19:11:41+00:00",
+   "category": "milestone",
+   "importance": 87,
+   "summary": "Columbus Crew host LIGA MX sides Tigres UANL, CF Pachuca and Club Necaxa in Leagues Cup 2027",
+   "angle": "Milestone post. Lead with the number or the first.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
+   "id": 1002,
+   "company": "tmrw_sports",
+   "title": "Chicago Gets NFL-Backed Pro Flag Football League With Tiger Woods and Rory McIlroy's TMRW Sports",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQem5IOFp6LTQ1X0xjYjB6b0ZsTENGVUQ2dnlOblNRcl8xMmtrNGdTbHg2cDhEUVFRaXhaVGFNNGwzN054Z05xczcwa1JveXpBczkzSTVFOW9sbmxPX0NrREJfMVRBVXByM0ZmVFdwaWh3R2lNOW92R1JDcHE5UTF6bGJkaEo1QTlQNGtQeDlSMXlhYm1Za2t5dFkwYlJVWlRnTjFrTWtWUjY?oc=5",
+   "source": "google_news",
+   "author": "On Tap Sports Net",
+   "published_at": "2026-12-09T16:27:05+00:00",
+   "category": "investment",
+   "importance": 63,
+   "summary": "Chicago Gets NFL-Backed Pro Flag Football League With Tiger Woods and Rory McIlroy's TMRW Sports",
+   "angle": "Announcement post. Lead with the deal and who is involved; tag the brand.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
    "id": 985,
    "company": "necaxa",
    "title": "Necaxa appoint Daniel Flores as Liga Femenil winter window moves begin",
@@ -254,7 +316,7 @@
    "summary": "TGL Adds Seventh Franchise and Launches Women's League as TMRW Sports Valuation Surpasses $1 Billion",
    "angle": "Announcement post. Lead with the deal and who is involved; tag the brand.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 981,
@@ -2685,36 +2747,6 @@
    "importance": 72,
    "summary": "This Weekend in Philly: 20/20 Photo Festival, Charli XCX, Breakaway Music Festival and more",
    "angle": "Save-the-date post now; countdown stories in the week of.",
-   "caption": "",
-   "view": "archive"
-  },
-  {
-   "id": 20,
-   "company": "tmrw_sports",
-   "title": "Tiger Woods, Rory McIlroy’s TMRW Sports Nears $1 Billion Valuation In New Funding Round",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa2d0eUdhM1doMURkTjJLUnI5YU4wMXFLakV1VmEyVVgxeWpnN2hhZ3RxWG9HS2FHWTlibjdSYUV6dUpIR2ZtemUxNVFIZTlQbFJKY3pVc1RaT3k4R2ttSE9EWFhFRXBaaWdYRk5SMXdjZjNzS2E3MkZRTEtEa3NBY3RaTzFWd3VYdnlMZ19FV0lLb2xtRW1mZw?oc=5",
-   "source": "google_news",
-   "author": "dallassportsjournal.com",
-   "published_at": "2026-09-11T04:38:18+00:00",
-   "category": "investment",
-   "importance": 57,
-   "summary": "Tiger Woods, Rory McIlroy’s TMRW Sports Nears $1 Billion Valuation In New Funding Round",
-   "angle": "Announcement post. Lead with the deal and who is involved; tag the brand.",
-   "caption": "",
-   "view": "archive"
-  },
-  {
-   "id": 19,
-   "company": "tmrw_sports",
-   "title": "New Funding Doubles TGL Parent Company Valuation to $1B",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcmU1enVlUG5sSWhMQ2MxdDFTdk54OWFuX1NxNFZIOTJkRFRxS004Uk9HYWltQndSd0hveThNVENDaXNjUXI4RGJWWExvSW9DTHV1ZmNqVUpsRWRxWW9jSVdLUERGQkRqTXZBV1FWWG5qcjFMTlczTElsYjdwMG9kNVdoeDhadVhoQTRSNjJaNkFUTTRpei0xTQ?oc=5",
-   "source": "google_news",
-   "author": "Front Office Sports",
-   "published_at": "2026-09-10T18:43:52+00:00",
-   "category": "investment",
-   "importance": 57,
-   "summary": "New Funding Doubles TGL Parent Company Valuation to $1B",
-   "angle": "Announcement post. Lead with the deal and who is involved; tag the brand.",
    "caption": "",
    "view": "archive"
   }
