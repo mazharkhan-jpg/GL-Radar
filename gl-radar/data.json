@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-10T15:49:26.450879+00:00",
+ "built_at": "2026-12-11T16:58:47.406718+00:00",
  "apify": {
   "month": "2026-12",
   "spent_usd": 0.0,
@@ -182,6 +182,53 @@
  ],
  "items": [
   {
+   "id": 1020,
+   "company": "necaxa",
+   "title": "FIRST TEAM NECXA ANNOUNCES ITS PRESEASON MATCHES AHEAD OF THE 2027 CLAUSURA",
+   "url": "https://clubnecaxa.mx/noticias/3851/NECAXA-DEFINE-SUS-PARTIDOS-DE-PRETEMPORADA-RUMBO-AL-CLAUSURA-2027",
+   "source": "website",
+   "author": "clubnecaxa.mx",
+   "published_at": "2026-12-11T16:58:01.136168+00:00",
+   "category": "event_announcement",
+   "importance": 90,
+   "summary": "FIRST TEAM NECXA ANNOUNCES ITS PRESEASON MATCHES AHEAD OF THE 2027 CLAUSURA",
+   "angle": "Save-the-date post now; countdown stories in the week of.",
+   "caption": "",
+   "view": "pending",
+   "lang": "es",
+   "title_original": "Primer equipo NECAXA DEFINE SUS PARTIDOS DE PRETEMPORADA RUMBO AL CLAUSURA 2027"
+  },
+  {
+   "id": 1013,
+   "company": "thirty_third_team",
+   "title": "NHL Raises Expansion Fee to US$3.5B, No Call on 33rd Team",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSzZzelZYRk8tTDdHQ3pSY21vV05wbWZ0ZDk4LTA3MmlYMWtzbW0zb01GeHVxY0s1VExwUTItUUpxRHFHUFJOM1M2QjluTXFoSnJYb3pMZEpHc1czTkE4b0NwWS1FWmdwWkNSbWw1bkhheUlJeVV3cGV0WjZLd2FLajBzN2N1NGlSR0tWbVlXcVZobHdEcXJIMDNB?oc=5",
+   "source": "google_news",
+   "author": "RG.org",
+   "published_at": "2026-12-11T07:38:52+00:00",
+   "category": "investment",
+   "importance": 63,
+   "summary": "NHL Raises Expansion Fee to US$3.5B, No Call on 33rd Team",
+   "angle": "Announcement post. Lead with the deal and who is involved; tag the brand.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
+   "id": 1014,
+   "company": "thirty_third_team",
+   "title": "NHL raises expansion fee, makes no decision on 33rd team",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRmxxWl9kOVJKMWE5djY2MFNacFd3czJISXdxMG5JdlQzT1pPa1dHWVVHbmV2SkVaSFQ4dk92cDNFTVNwMmNRNU9naTJRNV95c2ZvdVFnU0E4QU92WEtuVnkzZE9TQ25yb0o4b3pINkN4MVMzTXJYdjJoalktSnB3X0FBX29XcHZBY2JGNlU3c0x3d2ZmNWwtLQ?oc=5",
+   "source": "google_news",
+   "author": "Sportsnet.ca",
+   "published_at": "2026-12-11T01:35:00+00:00",
+   "category": "investment",
+   "importance": 63,
+   "summary": "NHL raises expansion fee, makes no decision on 33rd team",
+   "angle": "Announcement post. Lead with the deal and who is involved; tag the brand.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
    "id": 1011,
    "company": "necaxa",
    "title": "NECXA FIRST TEAM LEARNS ITS COMPETITION SCHEDULE FOR THE 2027 LEAGUES CUP",
@@ -197,6 +244,21 @@
    "view": "pending",
    "lang": "es",
    "title_original": "Primer equipo NECAXA CONOCE SU CALENDARIO DE COMPETENCIA PARA LA LEAGUES CUP 2027"
+  },
+  {
+   "id": 1016,
+   "company": "puttshack",
+   "title": "Puttshack Scottsdale rolls out holiday deals and seasonal cocktails",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQjlzbFFYWktHeHd3aDVNUWF4ZmJ3Z1M3V2ljU2M3TXJ5M3JzRHZtQWl6MDRQTXpNWjRORTJjLWlYU2w0ZGdlc2ZEV0cxTjFKcWFPRkVOVG9rWmMyUWpsXzRDT3MzR2xZZlFrX0NRVU5LVU9FNVIwcERsNkh3RHFLNHBpWkFacmJWOUFnSjg5ZTZSYnY4UTh4UW1nSlEzVG5vM2JRdVdGY2MxV0tWbmo2U2dwVG1aVTRCWThVSTRIUzh0QzF2amljZHJtVmFROUtWODV4N3RtRWNLbmIySG03UkZVWTU3QQ?oc=5",
+   "source": "google_news",
+   "author": "City Sun Times",
+   "published_at": "2026-12-09T23:15:00+00:00",
+   "category": "retail_expansion",
+   "importance": 59,
+   "summary": "Puttshack Scottsdale rolls out holiday deals and seasonal cocktails",
+   "angle": "Milestone post. Lead with where it is available now.",
+   "caption": "",
+   "view": "pending"
   },
   {
    "id": 1005,
@@ -286,7 +348,7 @@
    "summary": "WBNS-TV Events - 2027 Breakaway Music Festival - Friday",
    "angle": "Save-the-date post now; countdown stories in the week of.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 971,
@@ -301,7 +363,7 @@
    "summary": "Femenil DANIEL FLORES, NUEVO DIRECTOR TÉCNICO DE CENTELLAS PARA EL CLAUSURA 2027",
    "angle": "Low priority. Reshare to stories if the week needs filling.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 955,
@@ -2674,81 +2736,6 @@
    "view": "archive",
    "lang": "es",
    "title_original": "Primer equipo JUAN REYNOSO ES EL NUEVO DIRECTOR TÉCNICO DE LOS RAYOS DEL NECAXA."
-  },
-  {
-   "id": 3,
-   "company": "breakaway",
-   "title": "Breakaway Philadelphia 2026 is happening now — 2026-09-11 to 2026-09-12, Chester, PA",
-   "url": "https://www.breakawayfestival.com/festival/philadelphia-2026",
-   "source": "events",
-   "author": "Subaru Park Festival Grounds",
-   "published_at": "2026-09-12T14:53:48.728238+00:00",
-   "category": "event_reminder",
-   "importance": 100,
-   "summary": "Breakaway Philadelphia 2026 is happening now — 2026-09-11 to 2026-09-12, Chester, PA",
-   "angle": "Day-of stories. Repost from the brand's account while it is live.",
-   "caption": "",
-   "view": "archive"
-  },
-  {
-   "id": 2,
-   "company": "girlfriends",
-   "title": "Vans Warped Tour Mexico City 2026 is happening now — 2026-09-12 to 2026-09-13, Mexico City, Mexico",
-   "url": "https://www.vanswarpedtourmexico.com/lineup",
-   "source": "events",
-   "author": "Autódromo Hermanos Rodríguez",
-   "published_at": "2026-09-12T14:53:48.727135+00:00",
-   "category": "event_reminder",
-   "importance": 100,
-   "summary": "Vans Warped Tour Mexico City 2026 is happening now — 2026-09-12 to 2026-09-13, Mexico City, Mexico",
-   "angle": "Day-of stories. Repost from the brand's account while it is live.",
-   "caption": "",
-   "view": "archive"
-  },
-  {
-   "id": 1,
-   "company": "goldfinger",
-   "title": "Vans Warped Tour Mexico City 2026 is happening now — 2026-09-12 to 2026-09-13, Mexico City, Mexico",
-   "url": "https://www.vanswarpedtourmexico.com/",
-   "source": "events",
-   "author": "Autódromo Hermanos Rodríguez",
-   "published_at": "2026-09-12T14:53:48.725534+00:00",
-   "category": "event_reminder",
-   "importance": 100,
-   "summary": "Vans Warped Tour Mexico City 2026 is happening now — 2026-09-12 to 2026-09-13, Mexico City, Mexico",
-   "angle": "Day-of stories. Repost from the brand's account while it is live.",
-   "caption": "",
-   "view": "archive"
-  },
-  {
-   "id": 22,
-   "company": "tmrw_sports",
-   "title": "Tiger Woods' TMRW Sports nears $1 billion valuation",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaTRxOUVtWjRaMkRRaG4tY1VoT21ORFp1QlEzS3ItMW1jM2ZDbWZSQkRveGhucUduN1k1dFVGN0t0MHBNekFsQW1fall6d1ZDZW50TlBqWDZNZFNVVmJZWHJ6X3pFRkw1N043bVctRi1Tc0lEVnZHZHN3RWFlMW1lUlFMNXppZWUtVkZOWFozR0o0dlVfVk15dmpuMUNEa2hjajhmdDNVei1kdERYNUNLUk5VRQ?oc=5",
-   "source": "google_news",
-   "author": "Billionaires.Africa",
-   "published_at": "2026-09-11T20:56:10+00:00",
-   "category": "investment",
-   "importance": 57,
-   "summary": "Tiger Woods' TMRW Sports nears $1 billion valuation",
-   "angle": "Announcement post. Lead with the deal and who is involved; tag the brand.",
-   "caption": "",
-   "view": "archive"
-  },
-  {
-   "id": 4,
-   "company": "breakaway",
-   "title": "This Weekend in Philly: 20/20 Photo Festival, Charli XCX, Breakaway Music Festival and more",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLXZod0lRX3dvNjc0bGp1YTczZ2ZxSW94Y042dmZSczloVy1oT0hvTWhOc0czT2pBQVJUdGNUaW9lUjJOVDYyemlEYnhEcllQV0REdkZWOVIyYVdVQVZYSDBOTEJqMF9zeERUdkp4SGlJX2hqb2xoRVo5UUFNOUpOMU5DeE9panhrMkg0bDhZemtpaDlfbnExY2M2cVVKS3VVcFBQU0tLRGN4aWJoWnlVQ1AyOWVlNzMzYm5Gdm1GQWhmY21LSzJ2eDBJdUVObmNH?oc=5",
-   "source": "google_news",
-   "author": "PHL17.com",
-   "published_at": "2026-09-11T19:24:18+00:00",
-   "category": "event_announcement",
-   "importance": 72,
-   "summary": "This Weekend in Philly: 20/20 Photo Festival, Charli XCX, Breakaway Music Festival and more",
-   "angle": "Save-the-date post now; countdown stories in the week of.",
-   "caption": "",
-   "view": "archive"
   }
  ]
 }
