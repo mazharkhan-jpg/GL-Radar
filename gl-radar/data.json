@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-11T16:58:47.406718+00:00",
+ "built_at": "2026-12-12T15:59:26.457478+00:00",
  "apify": {
   "month": "2026-12",
   "spent_usd": 0.0,
@@ -291,6 +291,21 @@
    "view": "pending"
   },
   {
+   "id": 1022,
+   "company": "puttshack",
+   "title": "Puttshack Nashville to Host “Putt for Pride” in Celebration of Pride Month",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZEp4NzBsM0hzTGtndTE3ZHI0bzkzTjhtUk9uMlVxMEpIM0d6a2lpT1NyeF8tTHZUUTYzS0haSXQ3TzdfVENzN2M1Vy0yMFVYU0gyU19tQWVYbVNGdkNoRVNmSzMteWRXQUdnVnc0VWJENXdmTHRhVG1fSTlSTFNZaGQ2RVk1MWcxVVhEX2tUcU9RZnZBT2ZFdTI2R19FbmU1OG9Qa2dGMDRabWU0UG96Z3Fza29wRWlwWC1xYktpVjhna1hMUk5rOGhvMTNSYTZOOHpoblE3TFdsdw?oc=5",
+   "source": "google_news",
+   "author": "WKRN News 2",
+   "published_at": "2026-12-09T18:36:24+00:00",
+   "category": "content",
+   "importance": 50,
+   "summary": "Puttshack Nashville to Host “Putt for Pride” in Celebration of Pride Month",
+   "angle": "Evergreen. Good for a quiet day in the week; reshare to stories or feed.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
    "id": 1002,
    "company": "tmrw_sports",
    "title": "Chicago Gets NFL-Backed Pro Flag Football League With Tiger Woods and Rory McIlroy's TMRW Sports",
@@ -333,7 +348,7 @@
    "summary": "Fuerzas básicas LOS RAYOS QUE MILITAN EN LA TDP CIERRAN EL 2026 ANTE MINEROS",
    "angle": "Low priority. Reshare to stories if the week needs filling.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 972,
