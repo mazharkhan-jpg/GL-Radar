@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-16T12:56:57.395191+00:00",
+ "built_at": "2026-12-17T07:42:10.562959+00:00",
  "apify": {
   "month": "2026-12",
   "spent_usd": 0.0,
@@ -182,6 +182,36 @@
  ],
  "items": [
   {
+   "id": 1069,
+   "company": "necaxa",
+   "title": "Primer equipo EDGAR ZALDÍVAR SE INCORPORA AL EQUIPO DE AGUASCALIENTES",
+   "url": "https://clubnecaxa.mx/noticias/3852/EDGAR-ZALDVAR-SE-INCORPORA-AL-EQUIPO-DE-AGUASCALIENTES",
+   "source": "website",
+   "author": "clubnecaxa.mx",
+   "published_at": "2026-12-17T07:41:23.006238+00:00",
+   "category": "update",
+   "importance": 79,
+   "summary": "Primer equipo EDGAR ZALDÍVAR SE INCORPORA AL EQUIPO DE AGUASCALIENTES",
+   "angle": "Low priority. Reshare to stories if the week needs filling.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
+   "id": 1068,
+   "company": "necaxa",
+   "title": "Femenil CENTELLAS TENDRÁ TRES COMPROMISOS DE PREPARACIÓN RUMBO AL CLAUSURA 2027",
+   "url": "https://clubnecaxa.mx/noticias/3853/CENTELLAS-TENDR-TRES-COMPROMISOS-DE-PREPARACIN-RUMBO-AL-CLAUSURA-2027",
+   "source": "website",
+   "author": "clubnecaxa.mx",
+   "published_at": "2026-12-17T07:41:22.964764+00:00",
+   "category": "update",
+   "importance": 79,
+   "summary": "Femenil CENTELLAS TENDRÁ TRES COMPROMISOS DE PREPARACIÓN RUMBO AL CLAUSURA 2027",
+   "angle": "Low priority. Reshare to stories if the week needs filling.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
    "id": 1055,
    "company": "find_your_grind",
    "title": "! Image 1: Profile photo https://www.linkedin.com/authwall?trk=bf&trkInfo=AQEplekZfem4kQAAAaJ-7J5wgmwd---ZC3GXFXUIfeuTxE6E5VCi9zIpLVSnhJylZL...",
@@ -288,7 +318,7 @@
    "summary": "Puttshack Scottsdale rolls out holiday deals and seasonal cocktails",
    "angle": "Milestone post. Lead with where it is available now.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 1005,
@@ -303,7 +333,7 @@
    "summary": "Nashville SC to host Pachuca, Necaxa and Tigres in 2027 Leagues Cup Phase One",
    "angle": "Milestone post. Lead with the number or the first.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 1004,
@@ -318,7 +348,7 @@
    "summary": "Columbus Crew host LIGA MX sides Tigres UANL, CF Pachuca and Club Necaxa in Leagues Cup 2027",
    "angle": "Milestone post. Lead with the number or the first.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 1022,
@@ -333,7 +363,7 @@
    "summary": "Puttshack Nashville to Host “Putt for Pride” in Celebration of Pride Month",
    "angle": "Evergreen. Good for a quiet day in the week; reshare to stories or feed.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 1002,
@@ -348,7 +378,7 @@
    "summary": "Chicago Gets NFL-Backed Pro Flag Football League With Tiger Woods and Rory McIlroy's TMRW Sports",
    "angle": "Announcement post. Lead with the deal and who is involved; tag the brand.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 985,
@@ -2642,36 +2672,6 @@
    "importance": 72,
    "summary": "Breakaway Festival makes one of its final tour stops in Charlotte",
    "angle": "Save-the-date post now; countdown stories in the week of.",
-   "caption": "",
-   "view": "archive"
-  },
-  {
-   "id": 77,
-   "company": "breakaway",
-   "title": "Breakaway Carolina 2026 is in 7 days — 2026-09-25 to 2026-09-26, Concord, NC",
-   "url": "https://www.breakawayfestival.com/festival/carolina-2026",
-   "source": "events",
-   "author": "zMAX Dragway",
-   "published_at": "2026-09-18T01:46:55.859525+00:00",
-   "category": "event_reminder",
-   "importance": 96,
-   "summary": "Breakaway Carolina 2026 is in 7 days — 2026-09-25 to 2026-09-26, Concord, NC",
-   "angle": "Day-of stories. Repost from the brand's account while it is live.",
-   "caption": "",
-   "view": "archive"
-  },
-  {
-   "id": 76,
-   "company": "x_games",
-   "title": "September 17, 2026 805 BEER AND X GAMES EXTEND PARTNERSHIP THROUGH 2028",
-   "url": "https://www.xgames.com/news/805-beer-and-x-games-extend-partnership-through-2028",
-   "source": "website",
-   "author": "www.xgames.com",
-   "published_at": "2026-09-18T01:46:20.841340+00:00",
-   "category": "partnership",
-   "importance": 72,
-   "summary": "September 17, 2026 805 BEER AND X GAMES EXTEND PARTNERSHIP THROUGH 2028",
-   "angle": "Collab post or carousel. Tag both brands; lead with what the partnership unlocks.",
    "caption": "",
    "view": "archive"
   }
