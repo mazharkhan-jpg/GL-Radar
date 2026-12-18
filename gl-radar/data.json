@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T07:42:10.562959+00:00",
+ "built_at": "2026-12-18T07:05:59.460458+00:00",
  "apify": {
   "month": "2026-12",
   "spent_usd": 0.0,
@@ -182,6 +182,51 @@
  ],
  "items": [
   {
+   "id": 1084,
+   "company": "stableford",
+   "title": "! Image 1: Profile photo https://www.linkedin.com/authwall?trk=bf&trkInfo=AQFfrVhRv94djwAAAaKH-LRodmNr1W0UUvDAAnU-cFsEIK2Wy-ag8Lk YQRKNHWlBT...",
+   "url": "https://www.linkedin.com/company/stablefordclub/posts/",
+   "source": "linkedin",
+   "author": "linkedin.com/company/stablefordclub",
+   "published_at": "2026-12-18T07:05:53.940483+00:00",
+   "category": "press_feature",
+   "importance": 66,
+   "summary": "! Image 1: Profile photo https://www.linkedin.com/authwall?trk=bf&trkInfo=AQFfrVhRv94djwAAAaKH-LRodmNr1W0UUvDAAnU-cFsEIK",
+   "angle": "Feature share. Pull one strong line; link the piece in stories.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
+   "id": 1083,
+   "company": "stableford",
+   "title": "Final URL: https://www.linkedin.com/authwall?trk=bf&trkInfo=AQFfrVhRv94djwAAAaKH-LRodmNr1W0UUvDAAnU-cFsEIK2Wy-ag8Lk YQRKNHWlBT0pN2nfzG0TdZFn...",
+   "url": "https://www.linkedin.com/company/stablefordclub/posts/",
+   "source": "linkedin",
+   "author": "linkedin.com/company/stablefordclub",
+   "published_at": "2026-12-18T07:05:53.939643+00:00",
+   "category": "update",
+   "importance": 58,
+   "summary": "Final URL: https://www.linkedin.com/authwall?trk=bf&trkInfo=AQFfrVhRv94djwAAAaKH-LRodmNr1W0UUvDAAnU-cFsEIK2Wy-ag8Lk YQRK",
+   "angle": "Low priority. Reshare to stories if the week needs filling.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
+   "id": 1082,
+   "company": "x_games",
+   "title": "December 17, 2026 X Games Names Will Staeger Executive Producer of MoonPay X Games League",
+   "url": "https://www.xgames.com/news/x-games-names-will-staeger-executive-producer-of-moonpay-x-games-league",
+   "source": "website",
+   "author": "www.xgames.com",
+   "published_at": "2026-12-18T07:05:09.882402+00:00",
+   "category": "update",
+   "importance": 64,
+   "summary": "December 17, 2026 X Games Names Will Staeger Executive Producer of MoonPay X Games League",
+   "angle": "Low priority. Reshare to stories if the week needs filling.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
    "id": 1069,
    "company": "necaxa",
    "title": "Primer equipo EDGAR ZALDÍVAR SE INCORPORA AL EQUIPO DE AGUASCALIENTES",
@@ -286,7 +331,7 @@
    "summary": "NHL raises expansion fee, makes no decision on 33rd team",
    "angle": "Announcement post. Lead with the deal and who is involved; tag the brand.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 1011,
@@ -301,7 +346,7 @@
    "summary": "NECXA FIRST TEAM LEARNS ITS COMPETITION SCHEDULE FOR THE 2027 LEAGUES CUP",
    "angle": "Milestone post. Lead with the number or the first.",
    "caption": "",
-   "view": "pending",
+   "view": "archive",
    "lang": "es",
    "title_original": "Primer equipo NECAXA CONOCE SU CALENDARIO DE COMPETENCIA PARA LA LEAGUES CUP 2027"
   },
@@ -2627,51 +2672,6 @@
    "importance": 73,
    "summary": "Primer equipo LOS RAYOS NO LOGRAN SUMAR EN SU VISITA A SAN LUIS",
    "angle": "Low priority. Reshare to stories if the week needs filling.",
-   "caption": "",
-   "view": "archive"
-  },
-  {
-   "id": 85,
-   "company": "x_games",
-   "title": "September 19, 2026 Eileen Gu Goes No. 1 Overall with Mark McMorris No. 2 as Four Clubs Finalize Rosters at the MoonPay X Games League Winter Season Draft",
-   "url": "https://www.xgames.com/news/eileen-gu-goes-no-1-overall-as-four-clubs-finalize-rosters-at-the-moonpay-x-games-league-winter-season-draft",
-   "source": "website",
-   "author": "www.xgames.com",
-   "published_at": "2026-09-19T01:47:22.273033+00:00",
-   "category": "update",
-   "importance": 58,
-   "summary": "September 19, 2026 Eileen Gu Goes No. 1 Overall with Mark McMorris No. 2 as Four Clubs Finalize Rosters at the MoonPay X",
-   "angle": "Low priority. Reshare to stories if the week needs filling.",
-   "caption": "",
-   "view": "archive"
-  },
-  {
-   "id": 84,
-   "company": "x_games",
-   "title": "Eileen Gu Goes No. 1 Overall with Mark McMorris No. 2 as Four Clubs Finalize Rosters at the MoonPay X Games League Winter Season Draft",
-   "url": "https://www.xgames.com/news/eileen-gu-goes-no-1-overall-as-four-clubs-finalize-rosters-at-the-moonpay-x-games-league-winter-season-draft/",
-   "source": "rss",
-   "author": "Jordan Miller",
-   "published_at": "2026-09-18T22:27:55+00:00",
-   "category": "partnership",
-   "importance": 64,
-   "summary": "Eileen Gu Goes No. 1 Overall with Mark McMorris No. 2 as Four Clubs Finalize Rosters at the MoonPay X Games League Winte",
-   "angle": "Collab post or carousel. Tag both brands; lead with what the partnership unlocks.",
-   "caption": "",
-   "view": "archive"
-  },
-  {
-   "id": 78,
-   "company": "breakaway",
-   "title": "Breakaway Festival makes one of its final tour stops in Charlotte",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMm9oWkM5Wl9IWTRVUG9QV3lGVVNXdDJFSzU1aWY0bVpkTHd1WS1lczJ4V2g3RDhodkJFUHAxdXlWMTRJU2VoNUsxRTByVlBYWERLM3V4RGZqVDJoem0tdmRaNUw0azh2bnJnUENubnRJa29PbUREemtkbG1wRGJSQnRJd2hyeUNuTFUxNlR6a0dUTzJCbWIxRGczSWZhUjFPcmRnbWlPQVRsU29RNkFDUmdqQUdUUTd0UTgtcEpkVldKczFUQW9QWU9zWWNMNTA0Q1djS21jQ1VKQWJ5OXEzWktpcU9RR255Wnc?oc=5",
-   "source": "google_news",
-   "author": "WCNC",
-   "published_at": "2026-09-18T12:49:00+00:00",
-   "category": "event_announcement",
-   "importance": 72,
-   "summary": "Breakaway Festival makes one of its final tour stops in Charlotte",
-   "angle": "Save-the-date post now; countdown stories in the week of.",
    "caption": "",
    "view": "archive"
   }
