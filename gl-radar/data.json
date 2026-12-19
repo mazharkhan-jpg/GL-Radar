@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-18T07:05:59.460458+00:00",
+ "built_at": "2026-12-19T06:52:06.051536+00:00",
  "apify": {
   "month": "2026-12",
   "spent_usd": 0.0,
@@ -182,6 +182,36 @@
  ],
  "items": [
   {
+   "id": 1091,
+   "company": "necaxa",
+   "title": "Femenil CENTELLAS INICIA SU ETAPA DE PREPARACIÓN CON EMPATE ANTE SANTOS",
+   "url": "https://clubnecaxa.mx/noticias/3854/CENTELLAS-INICIA-SU-ETAPA-DE-PREPARACIN-CON-EMPATE-ANTE-SANTOS",
+   "source": "website",
+   "author": "clubnecaxa.mx",
+   "published_at": "2026-12-19T06:50:58.050036+00:00",
+   "category": "update",
+   "importance": 79,
+   "summary": "Femenil CENTELLAS INICIA SU ETAPA DE PREPARACIÓN CON EMPATE ANTE SANTOS",
+   "angle": "Low priority. Reshare to stories if the week needs filling.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
+   "id": 1086,
+   "company": "necaxa",
+   "title": "Necaxa 2026 Season Leagues Cup Scoring Stats",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVW5JdF9Ba3BGUVd2bjlCc3htQlpaemptOFFpQmZwT0VXbWE0WU0xRGJFdEJjN0c0Nzc2TzdfQ0RIdkRlbXp4dGt6cTl0bTVtcVRQSkF0N2F3QzZkSVVPUHVRcU9HcC01a0xsMEYwN0dvY2pwTlZSb3I2MW9oWDEyOGVnb0JPTVBCQm9sRkd1bDI?oc=5",
+   "source": "google_news",
+   "author": "ESPN",
+   "published_at": "2026-12-18T08:37:21+00:00",
+   "category": "milestone",
+   "importance": 78,
+   "summary": "Necaxa 2026 Season Leagues Cup Scoring Stats",
+   "angle": "Milestone post. Lead with the number or the first.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
    "id": 1084,
    "company": "stableford",
    "title": "! Image 1: Profile photo https://www.linkedin.com/authwall?trk=bf&trkInfo=AQFfrVhRv94djwAAAaKH-LRodmNr1W0UUvDAAnU-cFsEIK2Wy-ag8Lk YQRKNHWlBT...",
@@ -299,7 +329,7 @@
    "summary": "FIRST TEAM NECXA ANNOUNCES ITS PRESEASON MATCHES AHEAD OF THE 2027 CLAUSURA",
    "angle": "Save-the-date post now; countdown stories in the week of.",
    "caption": "",
-   "view": "pending",
+   "view": "archive",
    "lang": "es",
    "title_original": "Primer equipo NECAXA DEFINE SUS PARTIDOS DE PRETEMPORADA RUMBO AL CLAUSURA 2027"
   },
@@ -316,7 +346,7 @@
    "summary": "NHL Raises Expansion Fee to US$3.5B, No Call on 33rd Team",
    "angle": "Announcement post. Lead with the deal and who is involved; tag the brand.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 1014,
@@ -2641,36 +2671,6 @@
    "category": "update",
    "importance": 47,
    "summary": "La Quinta’s Newest Golf, And Surf, Spot Is Coral Mountain Desert Club",
-   "angle": "Low priority. Reshare to stories if the week needs filling.",
-   "caption": "",
-   "view": "archive"
-  },
-  {
-   "id": 88,
-   "company": "necaxa",
-   "title": "Fuerzas básicas JORNADA SIN PUNTOS PARA EL TALENTO #HECHOENNECAXA",
-   "url": "https://clubnecaxa.mx/noticias/3808/JORNADA-SIN-PUNTOS-PARA-EL-TALENTO-HECHOENNECAXA",
-   "source": "website",
-   "author": "clubnecaxa.mx",
-   "published_at": "2026-09-20T01:46:51.718118+00:00",
-   "category": "update",
-   "importance": 73,
-   "summary": "Fuerzas básicas JORNADA SIN PUNTOS PARA EL TALENTO #HECHOENNECAXA",
-   "angle": "Low priority. Reshare to stories if the week needs filling.",
-   "caption": "",
-   "view": "archive"
-  },
-  {
-   "id": 87,
-   "company": "necaxa",
-   "title": "Primer equipo LOS RAYOS NO LOGRAN SUMAR EN SU VISITA A SAN LUIS",
-   "url": "https://clubnecaxa.mx/noticias/3809/LOS-RAYOS-NO-LOGRAN-SUMAR-EN-SU-VISITA-A-SAN-LUIS",
-   "source": "website",
-   "author": "clubnecaxa.mx",
-   "published_at": "2026-09-20T01:46:51.709673+00:00",
-   "category": "update",
-   "importance": 73,
-   "summary": "Primer equipo LOS RAYOS NO LOGRAN SUMAR EN SU VISITA A SAN LUIS",
    "angle": "Low priority. Reshare to stories if the week needs filling.",
    "caption": "",
    "view": "archive"
