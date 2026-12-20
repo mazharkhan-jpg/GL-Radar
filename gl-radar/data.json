@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-19T06:52:06.051536+00:00",
+ "built_at": "2026-12-20T06:59:17.880659+00:00",
  "apify": {
   "month": "2026-12",
   "spent_usd": 0.0,
@@ -181,6 +181,36 @@
   }
  ],
  "items": [
+  {
+   "id": 1101,
+   "company": "necaxa",
+   "title": "Primer equipo LOS RAYOS SUMAN SUS PRIMEROS MINUTOS DE FUTBOL EN PRETEMPORADA",
+   "url": "https://clubnecaxa.mx/noticias/3855/LOS-RAYOS-SUMAN-SUS-PRIMEROS-MINUTOS-DE-FUTBOL-EN-PRETEMPORADA",
+   "source": "website",
+   "author": "clubnecaxa.mx",
+   "published_at": "2026-12-20T06:58:24.176650+00:00",
+   "category": "update",
+   "importance": 79,
+   "summary": "Primer equipo LOS RAYOS SUMAN SUS PRIMEROS MINUTOS DE FUTBOL EN PRETEMPORADA",
+   "angle": "Low priority. Reshare to stories if the week needs filling.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
+   "id": 1100,
+   "company": "rx3",
+   "title": "From a $50 million fund to $200 million in capital: How Aaron Rodgers turned RX3 Growth Partners into an",
+   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNWFZsdzZheWs3VjFJdVBzUDB6Z2hBMm5nTHlSQlMzTmVjdk1mTjh0bE9QSk5pR1dYTGViVVhSb2h5ZFY0NFJCZUZMalVRbU55RWp4ZnNzaHJsbWp0V2hQWXI3RnNGNWRvZ1Y3RVQzYmNGby1yc1Vvekh1UDBNZlRuWjZRTHlZTjdEWnFRSHppVnp5M3JEMHM0Q1p0ZlE3bjJ2RDJDMjVxc1hQWS1Kb1Q1RTI3YUx6dUtPaFlZLTBNWE9fXzJMM1J6cjV0QXAwQS1FSzVGdDZDa1BFeEJLTUNXWGpURVJ1OUgwSEtnbnBLT3RnLVJUU2VUS21jNnliWjJGZXJoTDVKRy04R3dsTjU5eHo4WXlsM3c3QmxvaG1TMDhuOEhXRWN0cnUtc29aeDNCZVJHYkVfdVNwWUJM0gHCAkFVX3lxTE9Ub0VseVUyUDh4eUhGeTVITDlaN0lOZEpuWUthQ3k0cFBhZWZXRVVBUWtsU04yRUxHdVJqLXdjNGY0QkY4bDI2U190b0JRUGRXbmFPT05TR2RGQVVHQW5HZXFCR01hUEVKeURmNlBGMWhOZl9hVGZLX2h5RnJXZWRyVDdOQmt4V0pvdmVPUXFlc28yVGNSTGpxQkRndmJUcXNtSEhBTkpWeFZfdXRRdllyUTZ4ZGcyOXhCOEthZkdSQW1DcmQ3VjFPVzl4UGlpZFBhV0ZHZ0pubmpUTERlcWt0ZFVJMEJUeGJ2T2ZoeURJWU5QRktzSXNkWGkzN2I1WFVvZHVnZlBXSVVhWldPZmNPR3JOMmU0SC01Wnc3dVVlVGl5TWN2VkF5c3JMOWppeGFtWVlTZ0FwWEphZWZSM0NGeEE?oc=5",
+   "source": "google_news",
+   "author": "The Times of India",
+   "published_at": "2026-12-19T22:50:00+00:00",
+   "category": "partnership",
+   "importance": 61,
+   "summary": "From a $50 million fund to $200 million in capital: How Aaron Rodgers turned RX3 Growth Partners into an",
+   "angle": "Collab post or carousel. Tag both brands; lead with what the partnership unlocks.",
+   "caption": "",
+   "view": "pending"
+  },
   {
    "id": 1091,
    "company": "necaxa",
