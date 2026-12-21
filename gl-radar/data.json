@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-20T06:59:17.880659+00:00",
+ "built_at": "2026-12-21T07:45:02.833411+00:00",
  "apify": {
   "month": "2026-12",
   "spent_usd": 0.0,
@@ -2672,36 +2672,6 @@
    "importance": 96,
    "summary": "Breakaway Carolina 2026 is in two days — 2026-09-25 to 2026-09-26, Concord, NC",
    "angle": "Day-of stories. Repost from the brand's account while it is live.",
-   "caption": "",
-   "view": "archive"
-  },
-  {
-   "id": 103,
-   "company": "necaxa",
-   "title": "Femenil CENTELLAS CAE ANTE RAYADAS EN LA JORNADA 8",
-   "url": "https://clubnecaxa.mx/noticias/3810/CENTELLAS-CAE-ANTE-RAYADAS-EN-LA-JORNADA-8",
-   "source": "website",
-   "author": "clubnecaxa.mx",
-   "published_at": "2026-09-22T01:47:57.535196+00:00",
-   "category": "update",
-   "importance": 79,
-   "summary": "Femenil CENTELLAS CAE ANTE RAYADAS EN LA JORNADA 8",
-   "angle": "Low priority. Reshare to stories if the week needs filling.",
-   "caption": "",
-   "view": "archive"
-  },
-  {
-   "id": 100,
-   "company": "coral_mountain",
-   "title": "La Quinta’s Newest Golf, And Surf, Spot Is Coral Mountain Desert Club",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTmhVSXd2Z1NNbzlKM0lzNkMwdWtyTEFwb2MxT3V1NVlZMmlRQlQyeF9teTJBZFpzMlVPVExhUVRjckJTYUlfRFNocTNZRWItdmI3Zllmc3piaVVDNDlKTUt3TGZ3dVE1UUFrVl81dVRJZmJLVkwwdWNtMnN0QkFsVW8yQVhSeHJ6OU13em93TE1iVzZOQ2hlRWRHUHJVMlJSY1RwUVpNNFN1eXVoN1lxSFNxOG9DUQ?oc=5",
-   "source": "google_news",
-   "author": "Forbes",
-   "published_at": "2026-09-22T00:17:05+00:00",
-   "category": "update",
-   "importance": 47,
-   "summary": "La Quinta’s Newest Golf, And Surf, Spot Is Coral Mountain Desert Club",
-   "angle": "Low priority. Reshare to stories if the week needs filling.",
    "caption": "",
    "view": "archive"
   }
