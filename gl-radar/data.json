@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-23T07:43:53.285146+00:00",
+ "built_at": "2026-12-24T07:50:14.333561+00:00",
  "apify": {
   "month": "2026-12",
   "spent_usd": 0.0,
@@ -181,6 +181,51 @@
   }
  ],
  "items": [
+  {
+   "id": 1152,
+   "company": "necaxa",
+   "title": "Primer equipo LOS RAYOS CIERRAN SU ETAPA DE TRABAJO EN EL CAR ANTE PUEBLA",
+   "url": "https://clubnecaxa.mx/noticias/3856/LOS-RAYOS-CIERRAN-SU-ETAPA-DE-TRABAJO-EN-EL-CAR-ANTE-PUEBLA",
+   "source": "website",
+   "author": "clubnecaxa.mx",
+   "published_at": "2026-12-24T07:49:25.172445+00:00",
+   "category": "update",
+   "importance": 79,
+   "summary": "Primer equipo LOS RAYOS CIERRAN SU ETAPA DE TRABAJO EN EL CAR ANTE PUEBLA",
+   "angle": "Low priority. Reshare to stories if the week needs filling.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
+   "id": 1151,
+   "company": "necaxa",
+   "title": "Cuerpo Técnico CENTELLAS SUMA SU PRIMER TRIUNFO DE PRETEMPORADA ANTE ATLAS",
+   "url": "https://clubnecaxa.mx/noticias/3857/CENTELLAS-SUMA-SU-PRIMER-TRIUNFO-DE-PRETEMPORADA-ANTE-ATLAS",
+   "source": "website",
+   "author": "clubnecaxa.mx",
+   "published_at": "2026-12-24T07:49:25.146629+00:00",
+   "category": "update",
+   "importance": 79,
+   "summary": "Cuerpo Técnico CENTELLAS SUMA SU PRIMER TRIUNFO DE PRETEMPORADA ANTE ATLAS",
+   "angle": "Low priority. Reshare to stories if the week needs filling.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
+   "id": 1146,
+   "company": "tmrw_sports",
+   "title": "Tiger Woods' TMRW Sports Closes Series B Round, Venture Valued At $1.2B",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdFpqdkNVRnYxNnUxNXNJRjQwaVVYVmdnanBKei1Zajg3ZUJJRURWUk0yWDJ6cHVmVTJwRk1ObmFSVkZRYU5NZkw0a3dBNHpSNW13elMzeVJhZzhrR1pRTUlyMWxSaTU3LXNPclcycEh3dWMzNjBpblZZbVk2QXpQTzBRblFOWGNuRXRld3VjLXQ5aUU?oc=5",
+   "source": "google_news",
+   "author": "AfroTech",
+   "published_at": "2026-12-23T18:17:29+00:00",
+   "category": "investment",
+   "importance": 72,
+   "summary": "Tiger Woods' TMRW Sports Closes Series B Round, Venture Valued At $1.2B",
+   "angle": "Announcement post. Lead with the deal and who is involved; tag the brand.",
+   "caption": "",
+   "view": "pending"
+  },
   {
    "id": 1137,
    "company": "tmrw_sports",
@@ -464,7 +509,7 @@
    "summary": "Primer equipo EDGAR ZALDÍVAR SE INCORPORA AL EQUIPO DE AGUASCALIENTES",
    "angle": "Low priority. Reshare to stories if the week needs filling.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 1068,
@@ -479,37 +524,7 @@
    "summary": "Femenil CENTELLAS TENDRÁ TRES COMPROMISOS DE PREPARACIÓN RUMBO AL CLAUSURA 2027",
    "angle": "Low priority. Reshare to stories if the week needs filling.",
    "caption": "",
-   "view": "pending"
-  },
-  {
-   "id": 1055,
-   "company": "find_your_grind",
-   "title": "! Image 1: Profile photo https://www.linkedin.com/authwall?trk=bf&trkInfo=AQEplekZfem4kQAAAaJ-7J5wgmwd---ZC3GXFXUIfeuTxE6E5VCi9zIpLVSnhJylZL...",
-   "url": "https://www.linkedin.com/company/find-your-grind/posts/",
-   "source": "linkedin",
-   "author": "linkedin.com/company/find-your-grind",
-   "published_at": "2026-12-16T12:56:06.870041+00:00",
-   "category": "press_feature",
-   "importance": 66,
-   "summary": "! Image 1: Profile photo https://www.linkedin.com/authwall?trk=bf&trkInfo=AQEplekZfem4kQAAAaJ-7J5wgmwd---ZC3GXFXUIfeuTxE",
-   "angle": "Feature share. Pull one strong line; link the piece in stories.",
-   "caption": "",
-   "view": "pending"
-  },
-  {
-   "id": 1054,
-   "company": "find_your_grind",
-   "title": "Final URL: https://www.linkedin.com/authwall?trk=bf&trkInfo=AQEplekZfem4kQAAAaJ-7J5wgmwd---ZC3GXFXUIfeuTxE6E5VCi9zIpLVSnhJylZLcrd4F173uaGZik...",
-   "url": "https://www.linkedin.com/company/find-your-grind/posts/",
-   "source": "linkedin",
-   "author": "linkedin.com/company/find-your-grind",
-   "published_at": "2026-12-16T12:56:06.869432+00:00",
-   "category": "update",
-   "importance": 58,
-   "summary": "Final URL: https://www.linkedin.com/authwall?trk=bf&trkInfo=AQEplekZfem4kQAAAaJ-7J5wgmwd---ZC3GXFXUIfeuTxE6E5VCi9zIpLVSn",
-   "angle": "Low priority. Reshare to stories if the week needs filling.",
-   "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 1020,
