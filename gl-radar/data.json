@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-24T07:50:14.333561+00:00",
+ "built_at": "2026-12-25T08:02:05.910042+00:00",
  "apify": {
   "month": "2026-12",
   "spent_usd": 0.0,
@@ -452,36 +452,6 @@
    "view": "pending"
   },
   {
-   "id": 1084,
-   "company": "stableford",
-   "title": "! Image 1: Profile photo https://www.linkedin.com/authwall?trk=bf&trkInfo=AQFfrVhRv94djwAAAaKH-LRodmNr1W0UUvDAAnU-cFsEIK2Wy-ag8Lk YQRKNHWlBT...",
-   "url": "https://www.linkedin.com/company/stablefordclub/posts/",
-   "source": "linkedin",
-   "author": "linkedin.com/company/stablefordclub",
-   "published_at": "2026-12-18T07:05:53.940483+00:00",
-   "category": "press_feature",
-   "importance": 66,
-   "summary": "! Image 1: Profile photo https://www.linkedin.com/authwall?trk=bf&trkInfo=AQFfrVhRv94djwAAAaKH-LRodmNr1W0UUvDAAnU-cFsEIK",
-   "angle": "Feature share. Pull one strong line; link the piece in stories.",
-   "caption": "",
-   "view": "pending"
-  },
-  {
-   "id": 1083,
-   "company": "stableford",
-   "title": "Final URL: https://www.linkedin.com/authwall?trk=bf&trkInfo=AQFfrVhRv94djwAAAaKH-LRodmNr1W0UUvDAAnU-cFsEIK2Wy-ag8Lk YQRKNHWlBT0pN2nfzG0TdZFn...",
-   "url": "https://www.linkedin.com/company/stablefordclub/posts/",
-   "source": "linkedin",
-   "author": "linkedin.com/company/stablefordclub",
-   "published_at": "2026-12-18T07:05:53.939643+00:00",
-   "category": "update",
-   "importance": 58,
-   "summary": "Final URL: https://www.linkedin.com/authwall?trk=bf&trkInfo=AQFfrVhRv94djwAAAaKH-LRodmNr1W0UUvDAAnU-cFsEIK2Wy-ag8Lk YQRK",
-   "angle": "Low priority. Reshare to stories if the week needs filling.",
-   "caption": "",
-   "view": "pending"
-  },
-  {
    "id": 1082,
    "company": "x_games",
    "title": "December 17, 2026 X Games Names Will Staeger Executive Producer of MoonPay X Games League",
@@ -494,7 +464,7 @@
    "summary": "December 17, 2026 X Games Names Will Staeger Executive Producer of MoonPay X Games League",
    "angle": "Low priority. Reshare to stories if the week needs filling.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 1069,
@@ -2822,21 +2792,6 @@
    "importance": 70,
    "summary": "MoonPay X Games League Names TOGETHXR as an Official Media Partner to Amplify the Next Generation of Action Sports Stars",
    "angle": "Collab post or carousel. Tag both brands; lead with what the partnership unlocks.",
-   "caption": "",
-   "view": "archive"
-  },
-  {
-   "id": 117,
-   "company": "breakaway",
-   "title": "Meet the DJ who won a spot at Breakaway Festival through TikTok",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVnQ5Um1TclRXMV91SkpYdHdMWThtR0pmY0xOM2F5bkV3Q0VEcFplYzVYNEFQVXRrRkhycThEamc2c2wxQTY3RDBld1duNVJ5MV9oMTRucHRCM3g5X3pZTENJOHNEUjI1ajRqOHJkTVFQV0lwN1dxWVV0WnNEeHFsZjVydGZvNnc1OEZzRE1wb2ZTYS1hRVFOclFRYWtQLVN5Q0Z4ZFhfNi1Va3BodjRRdzJZWlZfOFZZRmNBVWRhak1SM19aOFVfdXE0b1ZlTkFqckZjbG5iU2E2WC0yZ2dFMTVfN20xdDQ5Q0JzSWZhaw?oc=5",
-   "source": "google_news",
-   "author": "WCNC",
-   "published_at": "2026-09-25T14:03:00+00:00",
-   "category": "event_announcement",
-   "importance": 92,
-   "summary": "Meet the DJ who won a spot at Breakaway Festival through TikTok",
-   "angle": "Save-the-date post now; countdown stories in the week of.",
    "caption": "",
    "view": "archive"
   }
