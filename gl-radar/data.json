@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-26T07:43:55.904257+00:00",
+ "built_at": "2026-12-27T07:42:28.867457+00:00",
  "apify": {
   "month": "2026-12",
   "spent_usd": 0.0,
@@ -181,6 +181,36 @@
   }
  ],
  "items": [
+  {
+   "id": 1174,
+   "company": "necaxa",
+   "title": "Primer equipo SALVADOR REYES SE UNE A LOS RAYOS PARA EL CLAUSURA 2027",
+   "url": "https://clubnecaxa.mx/noticias/3860/SALVADOR-REYES-SE-UNE-A-LOS-RAYOS-PARA-EL-CLAUSURA-2027",
+   "source": "website",
+   "author": "clubnecaxa.mx",
+   "published_at": "2026-12-27T07:42:01.443077+00:00",
+   "category": "update",
+   "importance": 79,
+   "summary": "Primer equipo SALVADOR REYES SE UNE A LOS RAYOS PARA EL CLAUSURA 2027",
+   "angle": "Low priority. Reshare to stories if the week needs filling.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
+   "id": 1173,
+   "company": "necaxa",
+   "title": "Primer equipo EFRAÍN CONTRERAS VIVIRÁ UNA ETAPA EN AGUASCALIENTES",
+   "url": "https://clubnecaxa.mx/noticias/3861/EFRAN-CONTRERAS-VIVIR-UNA-ETAPA-EN-AGUASCALIENTES",
+   "source": "website",
+   "author": "clubnecaxa.mx",
+   "published_at": "2026-12-27T07:42:01.422715+00:00",
+   "category": "update",
+   "importance": 79,
+   "summary": "Primer equipo EFRAÍN CONTRERAS VIVIRÁ UNA ETAPA EN AGUASCALIENTES",
+   "angle": "Low priority. Reshare to stories if the week needs filling.",
+   "caption": "",
+   "view": "pending"
+  },
   {
    "id": 1152,
    "company": "necaxa",
@@ -389,7 +419,7 @@
    "summary": "Primer equipo LOS RAYOS SUMAN SUS PRIMEROS MINUTOS DE FUTBOL EN PRETEMPORADA",
    "angle": "Low priority. Reshare to stories if the week needs filling.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 1100,
@@ -404,7 +434,7 @@
    "summary": "From a $50 million fund to $200 million in capital: How Aaron Rodgers turned RX3 Growth Partners into an",
    "angle": "Collab post or carousel. Tag both brands; lead with what the partnership unlocks.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 1091,
