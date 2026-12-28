@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-27T07:42:28.867457+00:00",
+ "built_at": "2026-12-28T08:41:53.715768+00:00",
  "apify": {
   "month": "2026-12",
   "spent_usd": 0.0,
@@ -181,6 +181,51 @@
   }
  ],
  "items": [
+  {
+   "id": 1181,
+   "company": "lagc",
+   "title": "Tiger Woods shaky as Jupiter drops TGL season opener to LAGC",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWEJPcEhkVG5ybFR4bkgyekk0MlRpLWh2TVczQWhKX2FQaXhjbUVVaG5XN1ViUVhiLUQwUlpkVzNic3ZDOE8xSi1HV0tQMnhOYl85ZzAwcEJiWTQ3ZDZzV28wOXZobmxuT3dqRWRjOFdtXzdVODlybzlkZ0ZUMDZHU0FrZmoyU1AwVDFPUURuSzhHdG1rYUEwNnZfX1VwUEZZTFVyWDE1ZFFBOTl0Qi16NEJGeW5qRGdpMTYyQWt1ZHg4eW5ST2Fr?oc=5",
+   "source": "google_news",
+   "author": "NewsBreak: Local News & Alerts",
+   "published_at": "2026-12-27T23:47:15+00:00",
+   "category": "music_release",
+   "importance": 64,
+   "summary": "Tiger Woods shaky as Jupiter drops TGL season opener to LAGC",
+   "angle": "Release post. Repost the artwork; add a listening link to stories.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
+   "id": 1182,
+   "company": "lagc",
+   "title": "Tiger Woods impresses with practice swing ahead of TGL return against Los Angeles Golf Club",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPaktNWTZieUNkcUdUZ0NVZDNzVFBrd1piQmwwZ3hqUGlfZUxsbklnUXIxc2V4dy1QdnpEYUd3S25SUjRjQnVxZDhwQkl4RGI3dHlIUWVJdU0xaUhKcHVycHlTYkhYMl9oYkNHdVk5X2hUbG1HeFZnQUZtd1o1Vm9WbDF3VXZoV0JXbFdYc205bmdjZHJhZG5BNGdHNHpXTGR3YVJwV2F5R1FQYjFiZDB0cURzbEVGMS1HVjF0ZjloYV9QZklvNWFpaEt0VmtYRzVybEdvc04xMjRlYWZTS0pDa1lkTTl4Tm41c1Q4NE5NdmYwY09uQXFaMkd5UHgxSV9vNTZQNmVjLUdsZXUyNWfSAZMCQVVfeXFMTzc0cFVMckZyZ3VOVUJCTjlZLTBVNmozelY3RC12STBKaTlPZmt5emQ0cmNGRHk2VTdZdjdYclRkNVVqOFhmTmxwZnI3UUZjeUZ1d2Yxc0hEdmJKODN5enEtRDhGRmZsMzZVVURPWXk1em1iS2hTdXFTS2NzdUQ5Ynl6OC1GdkVZSkhHX0VScTZuWmhqbFZFWHlXNjRKS1VWejNGcUlyS0Y2ODFya0czQnVuZkFVVGZuV1hqdG8wemkxeDB4ckRqV0Izdy11OW8weDZvRVZhNUxfVWhDNEJzVHM1RHd5cXJNdFl2TjBmTzJyTXV4R0N6S2t1bW5heF94OEVPdmlDM2dIaXk4cGtWYkQySnc?oc=5",
+   "source": "google_news",
+   "author": "The Times of India",
+   "published_at": "2026-12-27T21:00:00+00:00",
+   "category": "event_announcement",
+   "importance": 63,
+   "summary": "Tiger Woods impresses with practice swing ahead of TGL return against Los Angeles Golf Club",
+   "angle": "Save-the-date post now; countdown stories in the week of.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
+   "id": 1180,
+   "company": "lagc",
+   "title": "Sahith Theegala of Los Angeles Golf Club plays a shot on the fourth hole during a match against Atlanta Drive GC at SoFi Center on March 17, 2026 in Palm Beach Gardens, Florida.",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPcFFGYmlWazliaTZYQnBlekN1MWZUYk9JTzhTNjNqeEdER1NEalMtOG9QQzNObFllWThRSmlUbTVkem0xaGVETnlLZkFpTmowelQ4bUN5elNtUkM4MjZhWEYxQ1EySEtDbTEtREFvaUJ1dWU5V0MyRTRYLU9GSkpuMDdXRDh0WU9jSThFeG15eFdLdEhPQU01cGRzQU04RFVUN0cxZmctdmhEQk5lRmVvWXcxZzBaT2QxUWZEelA5TUpmTnhvSWZQdDQ5bndmNUVOQnVWb0pnVF9LTUh4LVl5LUdzbDJ1UDVOZ0VNcTdKbEk3UFZQSmgyNm9udG9seU9zQUE?oc=5",
+   "source": "google_news",
+   "author": "The Daily News | Texas' Oldest Newspaper",
+   "published_at": "2026-12-27T18:18:10+00:00",
+   "category": "event_announcement",
+   "importance": 63,
+   "summary": "Sahith Theegala of Los Angeles Golf Club plays a shot on the fourth hole during a match against Atlanta Drive GC at SoFi",
+   "angle": "Save-the-date post now; countdown stories in the week of.",
+   "caption": "",
+   "view": "pending"
+  },
   {
    "id": 1174,
    "company": "necaxa",
@@ -389,7 +434,7 @@
    "summary": "Tiger Woods and Rory McIlroy's TMRW Sports Raises New Funding, Valuation Doubles to $1.2 Billion",
    "angle": "Announcement post. Lead with the deal and who is involved; tag the brand.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 1132,
@@ -404,7 +449,7 @@
    "summary": "DROPTICS 100000 SPEED X JYNXZI TOURNAMENT",
    "angle": "Low priority. Reshare to stories if the week needs filling.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 1101,
