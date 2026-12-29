@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-28T08:41:53.715768+00:00",
+ "built_at": "2026-12-29T08:49:08.634562+00:00",
  "apify": {
   "month": "2026-12",
   "spent_usd": 0.0,
@@ -182,6 +182,143 @@
  ],
  "items": [
   {
+   "id": 1212,
+   "company": "stableford",
+   "title": "! Image 6: Interior view of the spa with sauna, plunge pool, and marble sinks https://cdn.prod.website-files.com/6a708f64090e332d032a3215/6a...",
+   "url": "https://www.stableford.com/",
+   "source": "website",
+   "author": "www.stableford.com",
+   "published_at": "2026-12-29T08:48:46.484600+00:00",
+   "category": "update",
+   "importance": 64,
+   "summary": "! Image 6: Interior view of the spa with sauna, plunge pool, and marble sinks https://cdn.prod.website-files.com/6a708f6",
+   "angle": "Low priority. Reshare to stories if the week needs filling.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
+   "id": 1211,
+   "company": "brekky_golf",
+   "title": "! Image 10: Puttshack tech-infused indoor mini golf venue https://cdn.prod.website-files.com/69df4ed5480e898456b857f3/69ee8e81317822dcf1bd40...",
+   "url": "https://www.brekkygolf.com/portfolio",
+   "source": "website",
+   "author": "www.brekkygolf.com",
+   "published_at": "2026-12-29T08:48:41.752334+00:00",
+   "category": "update",
+   "importance": 64,
+   "summary": "! Image 10: Puttshack tech-infused indoor mini golf venue https://cdn.prod.website-files.com/69df4ed5480e898456b857f3/69",
+   "angle": "Low priority. Reshare to stories if the week needs filling.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
+   "id": 1210,
+   "company": "brekky_golf",
+   "title": "! Image 8: TGL presented by SoFi arena https://cdn.prod.website-files.com/69df4ed5480e898456b857f3/69ee7e48a4ea4495d1a6c73f Sofi%20%281%29.a...",
+   "url": "https://www.brekkygolf.com/portfolio",
+   "source": "website",
+   "author": "www.brekkygolf.com",
+   "published_at": "2026-12-29T08:48:41.746094+00:00",
+   "category": "update",
+   "importance": 64,
+   "summary": "! Image 8: TGL presented by SoFi arena https://cdn.prod.website-files.com/69df4ed5480e898456b857f3/69ee7e48a4ea4495d1a6c",
+   "angle": "Low priority. Reshare to stories if the week needs filling.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
+   "id": 1209,
+   "company": "brekky_golf",
+   "title": "! Image 6: Stableford clubhouse rendering on Barrington Avenue, West Los Angeles https://cdn.prod.website-files.com/69df4ed5480e898456b857f3...",
+   "url": "https://www.brekkygolf.com/portfolio",
+   "source": "website",
+   "author": "www.brekkygolf.com",
+   "published_at": "2026-12-29T08:48:41.740705+00:00",
+   "category": "update",
+   "importance": 64,
+   "summary": "! Image 6: Stableford clubhouse rendering on Barrington Avenue, West Los Angeles https://cdn.prod.website-files.com/69df",
+   "angle": "Low priority. Reshare to stories if the week needs filling.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
+   "id": 1208,
+   "company": "brekky_golf",
+   "title": "! Image 5: Malbon Buckets Cup tournament https://cdn.prod.website-files.com/69df4ed5480e898456b857f3/69eebde5b4bca85d2d618c39 Buckets%20Cup%...",
+   "url": "https://www.brekkygolf.com/portfolio",
+   "source": "website",
+   "author": "www.brekkygolf.com",
+   "published_at": "2026-12-29T08:48:41.738059+00:00",
+   "category": "milestone",
+   "importance": 75,
+   "summary": "! Image 5: Malbon Buckets Cup tournament https://cdn.prod.website-files.com/69df4ed5480e898456b857f3/69eebde5b4bca85d2d6",
+   "angle": "Milestone post. Lead with the number or the first.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
+   "id": 1207,
+   "company": "brekky_golf",
+   "title": "! Image 4: VidantaWorld Vallarta golf course, home of the Mexico Open https://cdn.prod.website-files.com/69df4ed5480e898456b857f3/69eebffb20...",
+   "url": "https://www.brekkygolf.com/portfolio",
+   "source": "website",
+   "author": "www.brekkygolf.com",
+   "published_at": "2026-12-29T08:48:41.736579+00:00",
+   "category": "retail_expansion",
+   "importance": 76,
+   "summary": "! Image 4: VidantaWorld Vallarta golf course, home of the Mexico Open https://cdn.prod.website-files.com/69df4ed5480e898",
+   "angle": "Milestone post. Lead with where it is available now.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
+   "id": 1206,
+   "company": "brekky_golf",
+   "title": "! Image 1: Skill Strike by Evenplay on Full Swing golf simulators https://cdn.prod.website-files.com/69df4ed5480e898456b857f3/69ee8994030268...",
+   "url": "https://www.brekkygolf.com/portfolio",
+   "source": "website",
+   "author": "www.brekkygolf.com",
+   "published_at": "2026-12-29T08:48:41.733830+00:00",
+   "category": "update",
+   "importance": 64,
+   "summary": "! Image 1: Skill Strike by Evenplay on Full Swing golf simulators https://cdn.prod.website-files.com/69df4ed5480e898456b",
+   "angle": "Low priority. Reshare to stories if the week needs filling.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
+   "id": 1205,
+   "company": "necaxa",
+   "title": "First team RONALD PEREIRA JOINS NECAXA FOR HIS FIRST EXPERIENCE IN MEXICAN SOCCER",
+   "url": "https://clubnecaxa.mx/noticias/3862/RONALD-PEREIRA-LLEGA-A-NECAXA-PARA-SU-PRIMERA-EXPERIENCIA-EN-EL-FUTBOL-MEXICANO",
+   "source": "website",
+   "author": "clubnecaxa.mx",
+   "published_at": "2026-12-29T08:47:50.174407+00:00",
+   "category": "update",
+   "importance": 79,
+   "summary": "First team RONALD PEREIRA JOINS NECAXA FOR HIS FIRST EXPERIENCE IN MEXICAN SOCCER",
+   "angle": "Low priority. Reshare to stories if the week needs filling.",
+   "caption": "",
+   "view": "pending",
+   "lang": "es",
+   "title_original": "Primer equipo RONALD PEREIRA LLEGA A NECAXA PARA SU PRIMERA EXPERIENCIA EN EL FUTBOL MEXICANO"
+  },
+  {
+   "id": 1204,
+   "company": "necaxa",
+   "title": "Primer equipo NECAXA SE IMPONE A ATLÉTICO MORELIA EN CASA CLUB",
+   "url": "https://clubnecaxa.mx/noticias/3863/NECAXA-SE-IMPONE-A-ATLTICO-MORELIA-EN-CASA-CLUB",
+   "source": "website",
+   "author": "clubnecaxa.mx",
+   "published_at": "2026-12-29T08:47:50.158161+00:00",
+   "category": "update",
+   "importance": 79,
+   "summary": "Primer equipo NECAXA SE IMPONE A ATLÉTICO MORELIA EN CASA CLUB",
+   "angle": "Low priority. Reshare to stories if the week needs filling.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
    "id": 1181,
    "company": "lagc",
    "title": "Tiger Woods shaky as Jupiter drops TGL season opener to LAGC",
@@ -329,7 +466,7 @@
    "summary": "Tiger Woods and Rory McIlroy’s TMRW Sports Hits $1.2 Billion Valuation",
    "angle": "Announcement post. Lead with the deal and who is involved; tag the brand.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 1109,
@@ -344,7 +481,7 @@
    "summary": "Tiger Woods TMRW Sports Valued At $1.2 Billion In New Funding Round",
    "angle": "Announcement post. Lead with the deal and who is involved; tag the brand.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 1115,
@@ -359,7 +496,7 @@
    "summary": "Tiger Woods and Rory McIlroy's TMRW Sports Hits Billion-Dollar Valuation Ahead of TGL Season 3",
    "angle": "Announcement post. Lead with the deal and who is involved; tag the brand.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 1111,
@@ -374,7 +511,7 @@
    "summary": "TMRW Sports Valued at $1.2 Billion In Series B Funding Round",
    "angle": "Announcement post. Lead with the deal and who is involved; tag the brand.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 1114,
@@ -389,7 +526,7 @@
    "summary": "Tiger Woods and Rory McIlroy’s TMRW Sports Hits a $1.2 Billion Valuation",
    "angle": "Announcement post. Lead with the deal and who is involved; tag the brand.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 1120,
@@ -404,7 +541,7 @@
    "summary": "TGL parent TMRW Sports closes Series B at $1.2B valuation",
    "angle": "Announcement post. Lead with the deal and who is involved; tag the brand.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 1112,
@@ -419,7 +556,7 @@
    "summary": "Tiger Woods’ TMRW Sports Closes Series B Fundraising Round That Values Company at $1.2 Billion",
    "angle": "Announcement post. Lead with the deal and who is involved; tag the brand.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 1122,
@@ -2852,21 +2989,6 @@
    "importance": 79,
    "summary": "Femenil CENTELLAS NO LOGRAN SUMAR ANTE TOLUCA",
    "angle": "Low priority. Reshare to stories if the week needs filling.",
-   "caption": "",
-   "view": "archive"
-  },
-  {
-   "id": 136,
-   "company": "x_games",
-   "title": "MoonPay X Games League Names TOGETHXR as an Official Media Partner to Amplify the Next Generation of Action Sports Stars",
-   "url": "https://www.xgames.com/news/moonpay-x-games-league-names-togethxr-as-an-official-media-partner-to-amplify-the-next-generation-of-action-sports-stars/",
-   "source": "rss",
-   "author": "Jordan Miller",
-   "published_at": "2026-09-29T15:47:31+00:00",
-   "category": "partnership",
-   "importance": 70,
-   "summary": "MoonPay X Games League Names TOGETHXR as an Official Media Partner to Amplify the Next Generation of Action Sports Stars",
-   "angle": "Collab post or carousel. Tag both brands; lead with what the partnership unlocks.",
    "caption": "",
    "view": "archive"
   }
