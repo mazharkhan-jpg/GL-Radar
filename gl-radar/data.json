@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-30T08:23:01.757887+00:00",
+ "built_at": "2026-12-31T08:24:52.404405+00:00",
  "apify": {
   "month": "2026-12",
   "spent_usd": 0.0,
@@ -181,6 +181,36 @@
   }
  ],
  "items": [
+  {
+   "id": 1229,
+   "company": "necaxa",
+   "title": "Primer equipo SERGIO AGUAYO LLEGA EL ATAQUE NECAXISTA",
+   "url": "https://clubnecaxa.mx/noticias/3865/SERGIO-AGUAYO-LLEGA-EL-ATAQUE-NECAXISTA",
+   "source": "website",
+   "author": "clubnecaxa.mx",
+   "published_at": "2026-12-31T08:24:31.016568+00:00",
+   "category": "update",
+   "importance": 79,
+   "summary": "Primer equipo SERGIO AGUAYO LLEGA EL ATAQUE NECAXISTA",
+   "angle": "Low priority. Reshare to stories if the week needs filling.",
+   "caption": "",
+   "view": "pending"
+  },
+  {
+   "id": 1228,
+   "company": "necaxa",
+   "title": "Femenil CENTELLAS CIERRA SU PRETEMPORADA CON TRIUNFO ANTE QUERÉTARO",
+   "url": "https://clubnecaxa.mx/noticias/3866/CENTELLAS-CIERRA-SU-PRETEMPORADA-CON-TRIUNFO-ANTE-QUERTARO",
+   "source": "website",
+   "author": "clubnecaxa.mx",
+   "published_at": "2026-12-31T08:24:30.977533+00:00",
+   "category": "update",
+   "importance": 79,
+   "summary": "Femenil CENTELLAS CIERRA SU PRETEMPORADA CON TRIUNFO ANTE QUERÉTARO",
+   "angle": "Low priority. Reshare to stories if the week needs filling.",
+   "caption": "",
+   "view": "pending"
+  },
   {
    "id": 1218,
    "company": "necaxa",
@@ -421,7 +451,7 @@
    "summary": "Primer equipo LOS RAYOS CIERRAN SU ETAPA DE TRABAJO EN EL CAR ANTE PUEBLA",
    "angle": "Low priority. Reshare to stories if the week needs filling.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 1151,
@@ -436,7 +466,7 @@
    "summary": "Cuerpo Técnico CENTELLAS SUMA SU PRIMER TRIUNFO DE PRETEMPORADA ANTE ATLAS",
    "angle": "Low priority. Reshare to stories if the week needs filling.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 1146,
@@ -451,7 +481,7 @@
    "summary": "Tiger Woods' TMRW Sports Closes Series B Round, Venture Valued At $1.2B",
    "angle": "Announcement post. Lead with the deal and who is involved; tag the brand.",
    "caption": "",
-   "view": "pending"
+   "view": "archive"
   },
   {
    "id": 1137,
@@ -2884,21 +2914,6 @@
    "importance": 78,
    "summary": "Breakaway Music Festival brings big names and lackluster visuals",
    "angle": "Save-the-date post now; countdown stories in the week of.",
-   "caption": "",
-   "view": "archive"
-  },
-  {
-   "id": 151,
-   "company": "necaxa",
-   "title": "Cantera RAYOS JUVENILES VIENEN DE ATRÁS Y VENCEN A PROMOTORA SAN LUIS",
-   "url": "https://clubnecaxa.mx/noticias/3815/RAYOS-JUVENILES-VIENEN-DE-ATRS-Y-VENCEN-A-PROMOTORA-SAN-LUIS",
-   "source": "website",
-   "author": "clubnecaxa.mx",
-   "published_at": "2026-10-02T01:53:00.553409+00:00",
-   "category": "update",
-   "importance": 79,
-   "summary": "Cantera RAYOS JUVENILES VIENEN DE ATRÁS Y VENCEN A PROMOTORA SAN LUIS",
-   "angle": "Low priority. Reshare to stories if the week needs filling.",
    "caption": "",
    "view": "archive"
   }
