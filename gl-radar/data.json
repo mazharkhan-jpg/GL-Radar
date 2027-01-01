@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-31T08:24:52.404405+00:00",
+ "built_at": "2027-01-01T09:06:21.832346+00:00",
  "apify": {
-  "month": "2026-12",
+  "month": "2027-01",
   "spent_usd": 0.0,
   "budget_usd": 4.6
  },
@@ -181,6 +181,21 @@
   }
  ],
  "items": [
+  {
+   "id": 1230,
+   "company": "necaxa",
+   "title": "Primer equipo NECAXA CONCLUYE SU PRETEMPORADA CON VISITA A QUERÉTARO",
+   "url": "https://clubnecaxa.mx/noticias/3867/NECAXA-CONCLUYE-SU-PRETEMPORADA-CON-VISITA-A-QUERTARO",
+   "source": "website",
+   "author": "clubnecaxa.mx",
+   "published_at": "2027-01-01T09:05:40.348649+00:00",
+   "category": "update",
+   "importance": 79,
+   "summary": "Primer equipo NECAXA CONCLUYE SU PRETEMPORADA CON VISITA A QUERÉTARO",
+   "angle": "Low priority. Reshare to stories if the week needs filling.",
+   "caption": "",
+   "view": "pending"
+  },
   {
    "id": 1229,
    "company": "necaxa",
@@ -2868,51 +2883,6 @@
    "category": "event_announcement",
    "importance": 72,
    "summary": "Reported assault injures man at Breakaway Festival as residents complain about music noise",
-   "angle": "Save-the-date post now; countdown stories in the week of.",
-   "caption": "",
-   "view": "archive"
-  },
-  {
-   "id": 155,
-   "company": "the_nice_guy",
-   "title": "Manage Consent Preferences",
-   "url": "https://www.theniceguyla.com",
-   "source": "website",
-   "author": "www.theniceguyla.com",
-   "published_at": "2026-10-03T01:53:20.712941+00:00",
-   "category": "update",
-   "importance": 59,
-   "summary": "Manage Consent Preferences",
-   "angle": "Low priority. Reshare to stories if the week needs filling.",
-   "caption": "",
-   "view": "archive"
-  },
-  {
-   "id": 154,
-   "company": "necaxa",
-   "title": "Fuerzas básicas LA CANTERA NECAXISTA RECIBIÓ EN CASA CLUB A CEFOR SAN LUIS",
-   "url": "https://clubnecaxa.mx/noticias/3816/LA-CANTERA-NECAXISTA-RECIBI-EN-CASA-CLUB-A-CEFOR-SAN-LUIS",
-   "source": "website",
-   "author": "clubnecaxa.mx",
-   "published_at": "2026-10-03T01:53:20.244080+00:00",
-   "category": "update",
-   "importance": 79,
-   "summary": "Fuerzas básicas LA CANTERA NECAXISTA RECIBIÓ EN CASA CLUB A CEFOR SAN LUIS",
-   "angle": "Low priority. Reshare to stories if the week needs filling.",
-   "caption": "",
-   "view": "archive"
-  },
-  {
-   "id": 152,
-   "company": "breakaway",
-   "title": "Breakaway Music Festival brings big names and lackluster visuals",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNcmYyWUhJVTg3ZkpOX0lpZlZmck94VUY5V3NKNUZGQlNJODVLeXM0VnBLMDJkdnBCNVNMcGcwcm1SMzFGUjhfeEtaenNiNVZOZjYyNll1dTN2Ylh6QlJCR1F4Zng?oc=5",
-   "source": "google_news",
-   "author": "Drexel Triangle",
-   "published_at": "2026-10-02T13:05:22+00:00",
-   "category": "event_announcement",
-   "importance": 78,
-   "summary": "Breakaway Music Festival brings big names and lackluster visuals",
    "angle": "Save-the-date post now; countdown stories in the week of.",
    "caption": "",
    "view": "archive"
